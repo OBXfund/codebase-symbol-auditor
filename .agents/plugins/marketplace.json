@@ -1,0 +1,20 @@
+{
+  "name": "codebase-symbol-auditor-marketplace",
+  "interface": {
+    "displayName": "Codebase Symbol Auditor"
+  },
+  "plugins": [
+    {
+      "name": "codebase-symbol-auditor",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codebase-symbol-auditor"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

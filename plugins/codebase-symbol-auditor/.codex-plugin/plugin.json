@@ -1,0 +1,37 @@
+{
+  "name": "codebase-symbol-auditor",
+  "version": "0.1.0",
+  "description": "Generate file-level and symbol-level codebase audits for refactoring, surfacing hidden features, and removing unused code.",
+  "author": {
+    "name": "Codebase Symbol Auditor Maintainers",
+    "url": "https://github.com/OBXfund/codebase-symbol-auditor"
+  },
+  "homepage": "https://github.com/OBXfund/codebase-symbol-auditor",
+  "repository": "https://github.com/OBXfund/codebase-symbol-auditor",
+  "license": "MIT",
+  "keywords": [
+    "code-audit",
+    "refactor",
+    "symbols",
+    "usage",
+    "technical-debt"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Codebase Symbol Auditor",
+    "shortDescription": "Audit symbols, usage, hidden features, and removal candidates in any repo.",
+    "longDescription": "Codebase Symbol Auditor helps Codex inventory files and declarations, map conservative usage signals, classify surfaced versus hidden capabilities, and generate Markdown and CSV reports for safer modular refactors.",
+    "developerName": "Codebase Symbol Auditor Maintainers",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Audit this repo for hidden features and removal candidates.",
+      "Create a symbol usage report for this project.",
+      "Find code that should be surfaced, contained, or removed."
+    ],
+    "brandColor": "#2563EB"
+  }
+}
